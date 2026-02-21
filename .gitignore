@@ -1,0 +1,5 @@
+data/
+Federated-Learning-PyTorch-master/data/
+Federated-Learning-PyTorch-master/save/
+__pycache__/
+*.pyc
